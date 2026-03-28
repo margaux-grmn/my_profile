@@ -1,0 +1,89 @@
+body {
+	background-color:#FFD9A8;
+	color: #85134A;
+	font-family: "Lora", serif;
+	font-size: 16px;
+
+}
+h1,h2,h3 {
+	font-family: "Roboto Slab", serif;
+
+}
+h1 {
+	color:red;
+	font-size:32px;
+	font-weight: 800;
+}
+h2 {
+	color:red;
+	font-size: 24px;
+	font-weight: 400;
+}
+a{
+	font-family: "Roboto Slab", serif;
+	text-decoration: none;
+	transition: color 0.3s ease;
+	color:orange;
+	font-weight: bold;
+}
+a:hover {
+	color: purple;
+
+}
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+.card-white {
+	background-color: #F08130;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.4);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+.img-circle {
+	border-radius:50%;
+}
+.btn-red {
+	background-color: orange;
+	color:#85134A;
+	padding: 15px 20px;
+	border-radius: 4px;
+}
+.btn-red:hover {
+	background:purple;
+	color:orange;
+}
+.list-inline li {
+	list-style: none;
+	padding-left: 0px;
+}
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i {
+	font-size: 40px;
+}
+.list-inline i:hover {
+	font-size: 40px;
+}
+#introduction p {
+	margin-bottom: 40px;
+}
+
+
+
+
+@media (max-width: 760px) {
+	.container {
+		width: 600px;
+	}
+}
+@media (max-width: 500px) {
+	.container {
+		width: 400px;
+	}
+}
